@@ -99,6 +99,9 @@ Plug 'psliwka/vim-smoothie'
 Plug 'nvim-lua/plenary.nvim'
 Plug 'nvim-telescope/telescope.nvim'
 
+"Copilot
+":Plug 'github/copilot.vim'
+
 "Plug 'glepnir/dashboard-nvim'
 
 "_____________________________

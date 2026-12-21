@@ -6,7 +6,7 @@ local map 				= vim.api.nvim_set_keymap
 local nmap 				= vim.keymap.set
 local default_opts 	= {noremap = true, silent = true}
 
--- teclas de dirreción descativadas
+-- teclas de dirección desactivadas
 map('', '<up>', 		'<nop>', {noremap = true})
 map('', '<down>', 	'<nop>', {noremap = true})
 map('', '<left>', 	'<nop>', {noremap = true})

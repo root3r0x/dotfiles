@@ -24,8 +24,7 @@ let g:coc_global_extensions = ['coc-solargraph']
 "  requerimos lua
 
 lua << EOF
---require 'lspconfig'.tsserver.setup{}
-  require 'lspconfig'.tsserver.setup{} 
+ require 'lspconfig'.tsserver.setup{}
 EOF
 
 function! SpecialTab() abort
